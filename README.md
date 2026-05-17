@@ -1,1 +1,1 @@
-# Main
+This is a calculator program I made using Java. It asks you to enter the brand and color of the calculator, then gives you a menu where you can add, subtract, multiply, or divide two numbers. It also saves your calculations in a history list you can check anytime. I used OOP concepts like abstract classes, inheritance, encapsulation, and ArrayList to build it. I also added try-catch so the program doesn't crash if someone types something wrong or divides by zero.
